@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* GIA Group Brand Colors */
+  --gia-blue-primary: #0066CC;
+  --gia-blue-dark: #004B99;
+  --gia-blue-light: #3399FF;
+  --gia-white: #FFFFFF;
+  --gia-gray-light: #F5F5F5;
+  --gia-gray-medium: #9E9E9E;
+  --gia-gray-dark: #424242;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', system-ui, -apple-system, sans-serif;
+  background-color: var(--gia-gray-light);
+  color: var(--gia-gray-dark);
+  line-height: 1.6;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gia-blue-primary text-white px-6 py-3 rounded-gia font-semibold hover:bg-gia-blue-dark transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-gia-gray-medium text-white px-6 py-3 rounded-gia font-semibold hover:bg-gia-gray-dark transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-white rounded-gia shadow-md p-6 hover:shadow-lg transition-shadow duration-200;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 border border-gia-gray-medium rounded-gia focus:outline-none focus:border-gia-blue-primary focus:ring-2 focus:ring-gia-blue-light/20 transition-all;
+  }
+}
